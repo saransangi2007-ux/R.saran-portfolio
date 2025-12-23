@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Saran R Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Saran <span>R.</span></a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html" class="active">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="admin.html"><i class="fas fa-user-lock"></i></a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>My Work</h1>
+        <p>Here are some of the projects I've worked on.</p>
+        
+        <div id="portfolio-container" class="portfolio-grid">
+            <!-- Projects will be loaded here dynamically -->
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Saran Ravichandran. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Inline script to trigger render if needed, but main.js should handle it
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProjects();
+        });
+    </script>
+</body>
+</html>
